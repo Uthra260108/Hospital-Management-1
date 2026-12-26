@@ -22,7 +22,6 @@ A **Python-based Hospital Management System** designed to manage patients, docto
 
 ## 🛠️ Technologies Used!
 
-
 * **Python**
 * **CSV Files**
 * **File Handling**
